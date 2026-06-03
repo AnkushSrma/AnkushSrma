@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-A passionate **Full-Stack Developer** from **India** 🇮🇳, specializing in modern web technologies and AI solutions. I love turning complex ideas into elegant, scalable applications that make a real impact.
+A passionate **Full-Stack Developer**, specializing in modern web technologies and AI solutions. I love turning complex ideas into elegant, scalable applications that make a real impact.
 
 ### 🎯 What I'm Currently Working On
 - Building innovative AI-powered applications with React and Node.js
